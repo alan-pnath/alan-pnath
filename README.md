@@ -1,6 +1,9 @@
 <h1 align="center">Hi 👋, I'm Alan P Nath</h1>
-<h3 align="center">Developer · Building useful things with code</h3>
+<h3 align="center">Software Engineer at RM Technologies India</h3>
 
+<p align="center">
+  Trivandrum, India · 2 years of experience
+</p>
 <p align="center">
   <a href="mailto:alanpnath1999@gmail.com">alanpnath1999@gmail.com</a>
 </p>
@@ -16,34 +19,32 @@
 
 ### 👨‍💻 About me
 
-- 💻 Developer working with C#, Python, Java, and JavaScript
-- 🌐 Interested in building across web applications and software
-- 📫 Reach me at **[alanpnath1999@gmail.com](mailto:alanpnath1999@gmail.com)**
+I'm a Software Engineer at **RM Technologies India** in **Trivandrum**, with **2 years of experience** and counting. I build software using the .NET stack and work with cloud and database technologies.
 
-### 🛠️ Languages and tools
+### 💼 Experience
 
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="42" alt="C#" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="42" alt="Python" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="42" alt="Java" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="42" alt="JavaScript" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="42" alt="HTML5" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="42" alt="MySQL" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="42" alt="MongoDB" />
-</p>
+**Software Engineer** · [RM Technologies India](https://www.google.com/search?q=RM+Technologies+India+Trivandrum)  
+Trivandrum, India · 2 years and counting
 
-### 📊 GitHub stats
+### 🛠️ Skills and technologies
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=alan-pnath&show_icons=true&include_all_commits=true&count_private=true&theme=dracula&hide_border=true" height="165" alt="Alan's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alan-pnath&layout=compact&langs_count=6&theme=dracula&hide_border=true" height="165" alt="Most used languages" />
+  <img src="https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET" />&nbsp;
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />&nbsp;
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />&nbsp;
+  <img src="https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure" />&nbsp;
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />&nbsp;
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />&nbsp;
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />&nbsp;
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />&nbsp;
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />&nbsp;
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
 </p>
 
+### 📊 GitHub
+
 <p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" height="150" alt="Animated illustration of a developer coding" />
+  <a href="https://github.com/alan-pnath"><img src="https://img.shields.io/badge/GitHub-View%20my%20profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="View my GitHub profile" /></a>
 </p>
 
-<!-- Snake animation appears after the profile's GitHub Actions workflow generates output/snake.svg. -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/alan-pnath/alan-pnath/output/snake.svg" alt="Contribution graph snake animation" />
-</p>
+<!-- All images use Shields.io badges to avoid reliance on generated profile assets. -->
